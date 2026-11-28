@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-27T19:59:04.483Z",
+  "updated": "2026-11-28T18:58:09.158Z",
   "markham": {
-    "total": 933,
-    "bungalow": 45,
-    "condo": 264,
-    "townhouse": 192,
-    "house": 434
+    "total": 928,
+    "bungalow": 44,
+    "condo": 263,
+    "townhouse": 193,
+    "house": 431
   },
   "areas": {
     "berczy-village": {
@@ -16,25 +16,25 @@
       "house": 23
     },
     "unionville": {
-      "total": 210,
+      "total": 209,
       "bungalow": 3,
-      "condo": 113,
+      "condo": 112,
       "townhouse": 27,
       "house": 61
     },
-    "thornhill": {
-      "total": 158,
-      "bungalow": 14,
-      "condo": 53,
-      "townhouse": 22,
-      "house": 80
-    },
     "cornell": {
-      "total": 66,
+      "total": 67,
       "bungalow": 0,
       "condo": 6,
-      "townhouse": 35,
+      "townhouse": 36,
       "house": 25
+    },
+    "thornhill": {
+      "total": 155,
+      "bungalow": 15,
+      "condo": 52,
+      "townhouse": 22,
+      "house": 78
     },
     "milliken-mills": {
       "total": 38,
@@ -51,32 +51,32 @@
       "house": 11
     },
     "angus-glen": {
-      "total": 24,
+      "total": 26,
       "bungalow": 2,
       "condo": 0,
-      "townhouse": 11,
-      "house": 12
+      "townhouse": 12,
+      "house": 13
     },
     "markham-village": {
       "total": 42,
       "bungalow": 5,
       "condo": 1,
       "townhouse": 6,
-      "house": 29
+      "house": 30
     },
     "wismer": {
-      "total": 54,
+      "total": 55,
       "bungalow": 0,
       "condo": 8,
       "townhouse": 18,
-      "house": 27
+      "house": 28
     },
     "greensborough": {
-      "total": 49,
+      "total": 47,
       "bungalow": 7,
       "condo": 15,
       "townhouse": 17,
-      "house": 15
+      "house": 13
     },
     "cathedraltown": {
       "total": 20,
