@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-28T18:58:09.158Z",
+  "updated": "2026-11-29T19:16:23.983Z",
   "markham": {
     "total": 928,
     "bungalow": 44,
     "condo": 263,
-    "townhouse": 193,
+    "townhouse": 192,
     "house": 431
   },
   "areas": {
@@ -16,7 +16,7 @@
       "house": 23
     },
     "unionville": {
-      "total": 209,
+      "total": 210,
       "bungalow": 3,
       "condo": 112,
       "townhouse": 27,
