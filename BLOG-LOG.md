@@ -429,3 +429,18 @@ Other queued drafts checked against live posts: living-in-unionville-markham-a-n
 - Photo: John Galloway House - 4 David Gohn Circle Markham Ontario1.JPG, Erwin Stuhr, CC BY-SA 3.0, cropped 1920x1280, about 410 kB, credited
 - Checks: style, blog, photos, translations, Tina lock, astro check (0 errors), build, links, thin, post photo all passed. Built page: one H1, FAQ schema, canonical, viewport, in sitemap-0.xml
 - Reserve schedule: ontario-non-resident-speculation-tax Monday November 30, 2026; capital-gains-inherited-property-ontario Wednesday December 2, 2026. Friday December 4, 2026: no prepared reserve yet. living-in-unionville duplicates the /unionville-markham/ guide and cornell-markham-real-estate has weak sources and no photo, so neither was scheduled. Next idea with sources started: Rouge National Urban Park access points on the Markham side (Parks Canada directions pages for Bob Hunter Memorial Park and the Reesor Road area)
+
+## 2026-11-30, ontario-non-resident-speculation-tax (Monday publish, reserve used)
+
+- Topic: the reserve scheduled for today. No post dated today was live (URL returned 404), no open PR or run was publishing one. It sits in the Thursday relocation list; the November 23 entry assigned it to this Monday
+- Primary keyword: Ontario non-resident speculation tax (title, description, slug, H1, opening sentence). Category buying
+- Changes today: date set to 2026-11-30, draft off, Markham neighbourhoods named in the opening, relocation service linked, closing rewritten in the owner's voice naming Kirby Chan and eXp Realty Brokerage. No facts changed
+- Sources re-opened today: Ontario.ca NRST main page, exemptions, rebates and transitional provisions; Ontario.ca calculating land transfer tax; Budget 2026 chapter 3 (proposed extension to January 1, 2029, new homes exempt, no definition); CMHC Act page (ban to January 1, 2027). Land transfer tax on $1,500,000 recalculated: $26,475
+- Re-check on January 1, 2027: the federal ban section depends on whether Parliament has passed the extension
+- Photo: existing credited aerial view of Markham
+- Search Console export (2026-11-24) read: neighbourhood and Cornell, Greensborough and Box Grove demand informed the Friday reserve. Queries and Pages are separate tables, so no query is matched to a page
+- Reserve schedule (dates verified, no clash): capital-gains-inherited-property-ontario Wednesday December 2, 2026; markham-homes-near-rouge-national-urban-park Friday December 4, 2026 (new); supplementary-tax-bill-new-home-markham Monday December 7, 2026 (new, adds detail to one paragraph in markham-property-tax)
+- The reserve drafts are drafts (not on the site). Re-verify figures on the day each goes out. capital-gains: the City certificate fee and the CRA pages on capital gains at death and the clearance certificate were confirmed today. Still to confirm before December 2 (pages too long to read in full today): the quoted 2025 inclusion rate in T4037, the one half sentence in the T3 guide and the trust categories in folio S1-F3-C2. Its CRA quotes must match the page word for word or be reworded
+- New reserve sources opened today: Parks Canada (directions, Bob Hunter, Tallgrass, Reesor Way, Monarch, Woodland, Black Walnut), TRCA (permit applications, decks, regulation mapping), City of Markham tax pages (account changes, FAQ, about your bill, payment options), MPAC (supplementary and omitted, Homeowners' Hub)
+- Needs owner attention: none
+- Checks: style, blog, photos, translations, Tina lock, astro check (0 errors), build (272 pages), links, thin, post photo all passed. A test build with the three reserves switched on also ran. Mobile checked at 390 pixels wide
