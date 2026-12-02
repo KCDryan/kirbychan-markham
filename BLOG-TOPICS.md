@@ -86,7 +86,7 @@ page opened during the run.
 - [ ] What a Certificate of Appointment of Estate Trustee is and when a sale needs one | selling | certificate of appointment estate trustee ontario
 - [ ] An estate trustee's duties when the estate includes a Markham home | selling | estate trustee duties ontario
 - [ ] Right of survivorship and what happens to jointly owned Ontario homes | costs-and-taxes | right of survivorship ontario
-- [ ] Capital gains on an inherited home in Ontario | costs-and-taxes | inherited property capital gains canada
+- [x] Capital gains on an inherited home in Ontario | costs-and-taxes | capital gains on inherited property in ontario | capital-gains-inherited-property-ontario
 - [ ] Clearing an estate home in Markham before it goes on the market | selling | estate clearing markham
 - [ ] Selling an estate home when several beneficiaries have to agree | selling | selling inherited house multiple owners
 - [ ] Insurance and utilities on a vacant estate home in Ontario | selling | vacant home insurance ontario
@@ -106,7 +106,7 @@ page opened during the run.
 - [ ] Seller property disclosure in Ontario: what you must say | selling | seller disclosure ontario
 - [ ] Open offers versus offer dates: how Markham sellers choose | selling | offer date strategy ontario
 - [x] Selling a tenanted property in Ontario | investing | selling tenanted property ontario | selling-tenanted-property-ontario
-- [ ] Markham property assessments and how to appeal to MPAC | costs-and-taxes | mpac appeal
+- [x] Markham property assessments and how to appeal to MPAC | costs-and-taxes | MPAC assessment appeal in Markham | mpac-assessment-appeal-markham (draft, scheduled 2026-12-09)
 
 ## Thursday: relocating to Markham
 
