@@ -1,47 +1,47 @@
 {
-  "updated": "2026-12-01T00:06:36.911Z",
+  "updated": "2026-12-02T09:02:46.860Z",
   "markham": {
-    "total": 928,
-    "bungalow": 44,
-    "condo": 262,
-    "townhouse": 197,
-    "house": 427
+    "total": 900,
+    "bungalow": 45,
+    "condo": 263,
+    "townhouse": 185,
+    "house": 412
   },
   "areas": {
     "berczy-village": {
-      "total": 30,
+      "total": 27,
       "bungalow": 2,
       "condo": 0,
-      "townhouse": 7,
-      "house": 23
+      "townhouse": 6,
+      "house": 21
     },
     "unionville": {
-      "total": 209,
-      "bungalow": 3,
+      "total": 204,
+      "bungalow": 4,
       "condo": 111,
       "townhouse": 27,
-      "house": 61
+      "house": 56
     },
     "cornell": {
-      "total": 64,
+      "total": 59,
       "bungalow": 0,
       "condo": 5,
-      "townhouse": 35,
-      "house": 24
+      "townhouse": 31,
+      "house": 23
     },
     "thornhill": {
-      "total": 159,
-      "bungalow": 16,
+      "total": 153,
+      "bungalow": 15,
       "condo": 52,
-      "townhouse": 24,
-      "house": 80
+      "townhouse": 21,
+      "house": 77
     },
     "milliken-mills": {
-      "total": 37,
+      "total": 36,
       "bungalow": 1,
       "condo": 2,
       "townhouse": 3,
-      "house": 23
+      "house": 22
     },
     "box-grove": {
       "total": 16,
@@ -51,38 +51,38 @@
       "house": 11
     },
     "angus-glen": {
-      "total": 25,
+      "total": 24,
       "bungalow": 2,
       "condo": 0,
-      "townhouse": 12,
-      "house": 12
-    },
-    "markham-village": {
-      "total": 40,
-      "bungalow": 5,
-      "condo": 1,
-      "townhouse": 6,
-      "house": 28
-    },
-    "wismer": {
-      "total": 55,
-      "bungalow": 0,
-      "condo": 8,
-      "townhouse": 18,
-      "house": 28
-    },
-    "greensborough": {
-      "total": 46,
-      "bungalow": 7,
-      "condo": 14,
-      "townhouse": 17,
+      "townhouse": 11,
       "house": 13
     },
+    "markham-village": {
+      "total": 36,
+      "bungalow": 4,
+      "condo": 1,
+      "townhouse": 6,
+      "house": 25
+    },
+    "wismer": {
+      "total": 53,
+      "bungalow": 0,
+      "condo": 8,
+      "townhouse": 17,
+      "house": 27
+    },
+    "greensborough": {
+      "total": 45,
+      "bungalow": 8,
+      "condo": 14,
+      "townhouse": 17,
+      "house": 12
+    },
     "cathedraltown": {
-      "total": 20,
+      "total": 19,
       "bungalow": 0,
       "condo": 10,
-      "townhouse": 5,
+      "townhouse": 4,
       "house": 5
     }
   }
