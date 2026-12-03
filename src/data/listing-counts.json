@@ -1,80 +1,80 @@
 {
-  "updated": "2026-12-02T09:02:46.860Z",
+  "updated": "2026-12-03T13:30:11.263Z",
   "markham": {
-    "total": 900,
+    "total": 895,
     "bungalow": 45,
-    "condo": 263,
-    "townhouse": 185,
-    "house": 412
+    "condo": 260,
+    "townhouse": 184,
+    "house": 411
   },
   "areas": {
     "berczy-village": {
-      "total": 27,
+      "total": 28,
       "bungalow": 2,
       "condo": 0,
-      "townhouse": 6,
+      "townhouse": 7,
       "house": 21
     },
     "unionville": {
-      "total": 204,
+      "total": 200,
       "bungalow": 4,
-      "condo": 111,
-      "townhouse": 27,
+      "condo": 108,
+      "townhouse": 26,
       "house": 56
     },
     "cornell": {
-      "total": 59,
+      "total": 60,
       "bungalow": 0,
-      "condo": 5,
+      "condo": 6,
       "townhouse": 31,
       "house": 23
     },
     "thornhill": {
-      "total": 153,
+      "total": 154,
       "bungalow": 15,
-      "condo": 52,
+      "condo": 53,
       "townhouse": 21,
-      "house": 77
+      "house": 78
     },
     "milliken-mills": {
-      "total": 36,
+      "total": 35,
       "bungalow": 1,
       "condo": 2,
       "townhouse": 3,
-      "house": 22
+      "house": 21
     },
     "box-grove": {
-      "total": 16,
+      "total": 14,
       "bungalow": 1,
-      "condo": 1,
+      "condo": 0,
       "townhouse": 3,
-      "house": 11
+      "house": 10
     },
     "angus-glen": {
-      "total": 24,
+      "total": 25,
       "bungalow": 2,
       "condo": 0,
-      "townhouse": 11,
-      "house": 13
+      "townhouse": 10,
+      "house": 15
     },
     "markham-village": {
-      "total": 36,
+      "total": 37,
       "bungalow": 4,
       "condo": 1,
       "townhouse": 6,
       "house": 25
     },
     "wismer": {
-      "total": 53,
+      "total": 52,
       "bungalow": 0,
-      "condo": 8,
+      "condo": 7,
       "townhouse": 17,
       "house": 27
     },
     "greensborough": {
-      "total": 45,
+      "total": 46,
       "bungalow": 8,
-      "condo": 14,
+      "condo": 15,
       "townhouse": 17,
       "house": 12
     },
