@@ -120,7 +120,7 @@ page opened during the run.
 - [x] Ontario's non-resident speculation tax and who it applies to | buying | non resident speculation tax ontario -> ontario-non-resident-speculation-tax
 - [ ] Choosing a Markham neighbourhood when you have never lived here | moving-to-markham | best neighbourhood in markham
 - [ ] Moving to Markham for work: commuting to the 404 and 407 employers | moving-to-markham | markham commute work
-- [ ] Rouge National Urban Park and the Markham neighbourhoods near it | neighbourhoods | rouge national urban park markham
+- [x] Rouge National Urban Park and the Markham neighbourhoods near it | neighbourhoods | rouge national urban park markham | markham-homes-near-rouge-national-urban-park
 
 ## Friday: upsizing in Markham
 
