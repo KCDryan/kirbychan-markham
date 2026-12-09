@@ -1,19 +1,19 @@
 {
   "_readme": "TRREB Market Watch figures for one month. Updated by the biweekly routine (UPDATE-PLAYBOOK.md, task D). Every page that quotes monthly prices reads from here. The comparison pages write their sentences from these numbers.",
-  "period": "September 2026",
-  "sourceUrl": "https://trreb.ca/wp-content/files/market-stats/market-watch/mw2609.pdf",
-  "report": "/market-reports/september-2026/",
-  "markham": { "sales": 245, "average": 1125353, "median": 1051000, "detSales": 108, "detAvg": 1534139, "condoSales": 55, "condoAvg": 574612 },
+  "period": "November 2026",
+  "sourceUrl": "https://trreb.ca/wp-content/files/market-stats/market-watch/mw2611.pdf",
+  "report": "/market-reports/november-2026/",
+  "markham": { "sales": 194, "average": 1056651, "median": 992000, "detSales": 87, "detAvg": 1398984, "condoSales": 44, "condoAvg": 593770 },
   "markhamByType": [
-    { "type": "Detached", "sales": 108, "average": 1534139, "median": 1381500 },
-    { "type": "Semi-detached", "sales": 18, "average": 1019322, "median": 999000 },
-    { "type": "Freehold townhouse", "sales": 30, "average": 977959, "median": 918490 },
-    { "type": "Condo townhouse", "sales": 23, "average": 829470, "median": 735000 },
-    { "type": "Condo apartment", "sales": 55, "average": 574612, "median": 535000 }
+    { "type": "Detached", "sales": 87, "average": 1398984, "median": 1300000 },
+    { "type": "Semi-detached", "sales": 10, "average": 961650, "median": 945000 },
+    { "type": "Freehold townhouse", "sales": 28, "average": 932325, "median": 907750 },
+    { "type": "Condo townhouse", "sales": 13, "average": 696752, "median": 685000 },
+    { "type": "Condo apartment", "sales": 44, "average": 593770, "median": 555000 }
   ],
   "cities": {
-    "richmond-hill": { "sales": 172, "average": 1189203, "median": 1079000, "detSales": 84, "detAvg": 1580643, "condoSales": 34, "condoAvg": 574564 },
-    "vaughan": { "sales": 213, "average": 1163441, "median": 1080000, "detSales": 108, "detAvg": 1599218, "condoSales": 62, "condoAvg": 548958 },
-    "toronto": { "sales": 1937, "average": 1034320, "median": 810000, "detSales": 640, "detAvg": 1562966, "condoSales": 884, "condoAvg": 640248 }
+    "richmond-hill": { "sales": 128, "average": 1232336, "median": 1147500, "detSales": 63, "detAvg": 1686147, "condoSales": 23, "condoAvg": 500239 },
+    "vaughan": { "sales": 198, "average": 1124903, "median": 1100000, "detSales": 97, "detAvg": 1525011, "condoSales": 56, "condoAvg": 573304 },
+    "toronto": { "sales": 1752, "average": 1014718, "median": 812500, "detSales": 585, "detAvg": 1499516, "condoSales": 780, "condoAvg": 650092 }
   }
 }

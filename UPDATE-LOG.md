@@ -7,6 +7,39 @@ A record of every automated update run, newest first. Written by the updater fol
 
 <!-- Newest entries go directly below this line. -->
 
+## 2026-12-09
+
+**Market figures:** Updated to TRREB Q3 2026 (July to September). 10 of 12 neighbourhoods reported. Milliken Mills (reported as East and West) and Downtown Markham (not a TRREB community) stay null. New report at /market-reports/november-2026/, which carries the November Market Watch tables and the Q3 neighbourhood table, the same shape as the September report. No October report was created.
+**News:** 2 items. /news/2026-12-09/ This is the first roundup published. Window used: November 9 to December 9, 2026.
+**Fact check:** thornhill, unionville, wismer. One wording change in unionville: the Arts Unionville programme was described as admitting students "from across York Region". YRDSB limits most disciplines to residents of its east area and only piano is open to all of York Region, so it now reads "from a wider part of York Region". Confirmed: Thornlea Secondary School and Bur Oak Secondary School as YRDSB schools, Unionville High School's audition based arts programme, Bill Crothers Secondary School's own application process, Unionville GO on the Stouffville line with Viva and YRT connections, YRT local routes at Mount Joy GO, the Varley Art Gallery at 216 Main Street Unionville.
+**Monthly city figures:** Updated to TRREB Market Watch November 2026 for Markham, Richmond Hill, Vaughan and the City of Toronto. Every average was cross-checked against dollar volume divided by sales and the Markham rows by type (with 12 link sales) add up to the 194 all types sales. October 2026 was never shown because November was already out.
+**Downsizing guide:** Neighbourhood table moved to Q3 2026 in all four languages. Citywide table stays on Q3 2026 (Q4 needs the December Market Watch, which returned 404). Both tables now show the same quarter, so the "not out yet" wording was removed. The condo apartment counts (72 of Unionville's 129 sales, 9 of Thornhill's 16) were read from labelled bars in the Q3 report and the counts by type add up to each community's total.
+
+Sources:
+- TRREB Community Housing Market Report, Markham, Q3 2026: https://trreb.ca/wp-content/files/market-stats/community-reports/2026/Q3/MarkhamQ32026.pdf
+- TRREB Market Watch, November 2026: https://trreb.ca/wp-content/files/market-stats/market-watch/mw2611.pdf
+- TRREB Market Watch, October 2026 (opened, not used): https://trreb.ca/wp-content/files/market-stats/market-watch/mw2610.pdf
+- Metrolinx news, December 8, 2026: https://www.metrolinx.com/en/news/final-tunnel-boring-machine-arrives-for-yonge-north-subway-extension
+- City of Markham news release, November 24, 2026: https://www.markham.ca/about-city-markham/news/news-releases/2026-inaugural-address-mayor-frank-scarpitti
+- YRDSB, Arts Unionville: https://unionville-hs.yrdsb.ca/arts-unionville
+- YRDSB, Bill Crothers Secondary School application process: https://billcrothers-ss.yrdsb.ca/node/1225
+- YRDSB, Thornlea Secondary School: https://thornlea-ss.yrdsb.ca/about-us
+- YRDSB, Bur Oak Secondary School: https://buroak-ss.yrdsb.ca/
+- Metrolinx, Stouffville line GO Expansion, Unionville GO: https://www.metrolinx.com/en/projects-and-programs/stouffville-line-go-expansion/what-were-building/unionville
+- York Region Transit, YRT service to GO stations: https://www.yrt.ca/en/schedules-and-maps/yrt-service-to-go-stations.aspx
+- York Region Transit, Explore with YRT: https://www.yrt.ca/schedules-routes-and-services/plan-your-trip/explore-with-yrt/
+- Varley Art Gallery of Markham: https://varleyartgallery.ca/
+
+Needs owner attention:
+- The neighbourhood ticker and the house prices page now show Q3 2026 medians, but the 12 neighbourhood pages, the other guides and some blog posts still quote Q2 2026 (April to June) figures. They are labelled with their period so they are not wrong, only older. The playbook does not let this routine change them. The same gap was closed by hand on October 13 for Q2.
+- The second news item is the mayor's inaugural address (housing, parkland and Viva plans). It is written as stated plans, not approvals. If it reads as too political, delete `src/content/news/2026-12-09.mdx`, because one item alone is below the minimum of two.
+- The downsizing guide still says the neighbourhood table "should not be compared directly against the citywide table above". Both now cover Q3, but one shows medians and the other averages, so the sentence was left.
+- Not verified and left as is on the three pages: Viva and YRT on Yonge Street and Highway 7 in Thornhill, TTC connections at Steeles, the GO commute minutes (the Table 71 timetable could not be read), Bill Crothers being "sport focused" (the school says it is more than a sports school), Toogood Pond trails, YCDSB elementary schools, Bur Oak's catchment and the Wismer plazas. The TRREB Q2 and GO timetable links were kept in each page's sources because the pages still quote those figures.
+- Opened and rejected for news: Markham deputy fire chief appointments (staffing), York Region newsroom items for November 16 to December 4 (none name Markham housing or services), the YRT service changes page (December 20 and January 3 changes to Markham routes, no posting date shown), other Metrolinx items. yrdsb.ca news, news.ontario.ca, yorkregion.com and thestar.com would not open.
+- No run was logged for November 22 and this run happened on December 9, not December 8. The task only runs while the Claude app is open.
+- Commits use the KCDryan noreply address. The task prompt takes the email from the last commit, which today was the listing counts bot.
+- Still on August figures and not touched: the first-time buyers guide (English and Chinese), the Downtown neighbourhood page and the fees video page.
+
 ## 2026-10-22
 
 **Market figures:** No change. The TRREB community reports page still lists Q2 2026 as the newest Markham report.
