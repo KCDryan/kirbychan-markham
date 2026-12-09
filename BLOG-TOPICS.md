@@ -106,7 +106,7 @@ page opened during the run.
 - [ ] Seller property disclosure in Ontario: what you must say | selling | seller disclosure ontario
 - [ ] Open offers versus offer dates: how Markham sellers choose | selling | offer date strategy ontario
 - [x] Selling a tenanted property in Ontario | investing | selling tenanted property ontario | selling-tenanted-property-ontario
-- [x] Markham property assessments and how to appeal to MPAC | costs-and-taxes | MPAC assessment appeal in Markham | mpac-assessment-appeal-markham (draft, scheduled 2026-12-09)
+- [x] Markham property assessments and how to appeal to MPAC | costs-and-taxes | MPAC assessment appeal in Markham | mpac-assessment-appeal-markham
 
 ## Thursday: relocating to Markham
 
