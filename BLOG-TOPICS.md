@@ -113,7 +113,7 @@ page opened during the run.
 - [ ] Moving to Markham from overseas: a first year checklist | moving-to-markham | moving to markham
 - [ ] Moving from Toronto to Markham: what changes | moving-to-markham | moving from toronto to markham
 - [ ] YRT and Viva: getting around Markham without a car | moving-to-markham | yrt viva markham
-- [ ] Registering for an Ontario health card and a licence after a move | moving-to-markham | ontario health card newcomer
+- [x] Registering for an Ontario health card and a licence after a move | moving-to-markham | ontario health card newcomer | ontario-health-card-after-moving-to-markham
 - [ ] Enrolling a child in a York Region school after a move | moving-to-markham | york region school registration
 - [ ] Setting up utilities, water and waste collection in Markham | moving-to-markham | markham utilities setup
 - [ ] Renting in Markham before you buy: what a year costs | moving-to-markham | renting in markham
