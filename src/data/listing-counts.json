@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-10T01:31:30.876Z",
+  "updated": "2026-12-11T04:26:18.083Z",
   "markham": {
-    "total": 873,
+    "total": 878,
     "bungalow": 47,
-    "condo": 262,
+    "condo": 266,
     "townhouse": 166,
     "house": 401
   },
@@ -16,32 +16,32 @@
       "house": 22
     },
     "unionville": {
-      "total": 204,
+      "total": 206,
       "bungalow": 4,
-      "condo": 109,
+      "condo": 112,
       "townhouse": 23,
-      "house": 59
+      "house": 58
     },
     "cornell": {
       "total": 53,
       "bungalow": 0,
-      "condo": 6,
+      "condo": 7,
       "townhouse": 28,
-      "house": 19
+      "house": 18
     },
     "thornhill": {
-      "total": 151,
-      "bungalow": 17,
+      "total": 153,
+      "bungalow": 16,
       "condo": 53,
       "townhouse": 18,
-      "house": 78
+      "house": 80
     },
     "milliken-mills": {
-      "total": 33,
+      "total": 32,
       "bungalow": 1,
       "condo": 2,
       "townhouse": 2,
-      "house": 19
+      "house": 18
     },
     "box-grove": {
       "total": 14,
@@ -67,23 +67,23 @@
     "wismer": {
       "total": 47,
       "bungalow": 0,
-      "condo": 5,
-      "townhouse": 16,
-      "house": 25
+      "condo": 6,
+      "townhouse": 14,
+      "house": 26
     },
     "greensborough": {
-      "total": 46,
-      "bungalow": 8,
+      "total": 47,
+      "bungalow": 9,
       "condo": 15,
       "townhouse": 16,
-      "house": 13
+      "house": 14
     },
     "cathedraltown": {
       "total": 22,
       "bungalow": 0,
       "condo": 13,
-      "townhouse": 4,
-      "house": 5
+      "townhouse": 5,
+      "house": 4
     }
   }
 }
