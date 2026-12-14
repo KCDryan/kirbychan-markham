@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-13T02:57:53.477Z",
+  "updated": "2026-12-14T02:29:16.665Z",
   "markham": {
-    "total": 863,
+    "total": 862,
     "bungalow": 46,
-    "condo": 257,
-    "townhouse": 163,
-    "house": 396
+    "condo": 258,
+    "townhouse": 162,
+    "house": 395
   },
   "areas": {
     "berczy-village": {
@@ -30,11 +30,11 @@
       "house": 18
     },
     "thornhill": {
-      "total": 151,
+      "total": 149,
       "bungalow": 15,
       "condo": 52,
-      "townhouse": 19,
-      "house": 78
+      "townhouse": 18,
+      "house": 77
     },
     "milliken-mills": {
       "total": 33,
