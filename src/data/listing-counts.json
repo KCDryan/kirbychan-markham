@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-16T20:18:34.057Z",
+  "updated": "2026-12-17T17:13:49.127Z",
   "markham": {
-    "total": 826,
+    "total": 818,
     "bungalow": 45,
-    "condo": 248,
-    "townhouse": 160,
-    "house": 375
+    "condo": 246,
+    "townhouse": 158,
+    "house": 371
   },
   "areas": {
     "berczy-village": {
@@ -16,32 +16,32 @@
       "house": 19
     },
     "unionville": {
-      "total": 197,
+      "total": 194,
       "bungalow": 4,
-      "condo": 105,
+      "condo": 104,
       "townhouse": 21,
-      "house": 57
+      "house": 55
     },
     "cornell": {
-      "total": 49,
+      "total": 48,
       "bungalow": 0,
       "condo": 5,
-      "townhouse": 28,
+      "townhouse": 27,
       "house": 16
     },
     "thornhill": {
-      "total": 144,
+      "total": 141,
       "bungalow": 15,
-      "condo": 51,
-      "townhouse": 21,
-      "house": 71
+      "condo": 50,
+      "townhouse": 20,
+      "house": 70
     },
     "milliken-mills": {
-      "total": 31,
+      "total": 30,
       "bungalow": 1,
       "condo": 2,
       "townhouse": 2,
-      "house": 17
+      "house": 16
     },
     "box-grove": {
       "total": 15,
@@ -79,9 +79,9 @@
       "house": 13
     },
     "cathedraltown": {
-      "total": 20,
+      "total": 19,
       "bungalow": 0,
-      "condo": 11,
+      "condo": 10,
       "townhouse": 5,
       "house": 4
     }
