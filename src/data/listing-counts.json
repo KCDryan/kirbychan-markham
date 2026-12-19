@@ -1,47 +1,47 @@
 {
-  "updated": "2026-12-18T16:47:35.578Z",
+  "updated": "2026-12-19T15:55:05.191Z",
   "markham": {
-    "total": 804,
-    "bungalow": 45,
-    "condo": 240,
-    "townhouse": 157,
-    "house": 364
+    "total": 796,
+    "bungalow": 46,
+    "condo": 239,
+    "townhouse": 156,
+    "house": 358
   },
   "areas": {
     "berczy-village": {
-      "total": 26,
+      "total": 25,
       "bungalow": 2,
       "condo": 1,
       "townhouse": 6,
-      "house": 19
+      "house": 18
     },
     "unionville": {
-      "total": 190,
+      "total": 191,
       "bungalow": 4,
-      "condo": 102,
+      "condo": 103,
       "townhouse": 21,
       "house": 53
     },
     "cornell": {
-      "total": 47,
+      "total": 46,
       "bungalow": 0,
       "condo": 4,
-      "townhouse": 27,
+      "townhouse": 26,
       "house": 16
     },
     "thornhill": {
-      "total": 137,
-      "bungalow": 15,
-      "condo": 49,
+      "total": 135,
+      "bungalow": 16,
+      "condo": 48,
       "townhouse": 20,
-      "house": 67
+      "house": 66
     },
     "milliken-mills": {
-      "total": 30,
+      "total": 29,
       "bungalow": 1,
       "condo": 2,
       "townhouse": 2,
-      "house": 16
+      "house": 15
     },
     "box-grove": {
       "total": 15,
@@ -65,10 +65,10 @@
       "house": 22
     },
     "greensborough": {
-      "total": 44,
+      "total": 43,
       "bungalow": 8,
       "condo": 14,
-      "townhouse": 15,
+      "townhouse": 14,
       "house": 13
     },
     "cathedraltown": {
