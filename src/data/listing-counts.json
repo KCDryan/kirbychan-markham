@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-19T15:55:05.191Z",
+  "updated": "2026-12-20T16:10:32.394Z",
   "markham": {
-    "total": 796,
+    "total": 794,
     "bungalow": 46,
-    "condo": 239,
-    "townhouse": 156,
-    "house": 358
+    "condo": 237,
+    "townhouse": 157,
+    "house": 357
   },
   "areas": {
     "berczy-village": {
@@ -16,9 +16,9 @@
       "house": 18
     },
     "unionville": {
-      "total": 191,
+      "total": 190,
       "bungalow": 4,
-      "condo": 103,
+      "condo": 102,
       "townhouse": 21,
       "house": 53
     },
@@ -32,8 +32,8 @@
     "thornhill": {
       "total": 135,
       "bungalow": 16,
-      "condo": 48,
-      "townhouse": 20,
+      "condo": 47,
+      "townhouse": 21,
       "house": 66
     },
     "milliken-mills": {
