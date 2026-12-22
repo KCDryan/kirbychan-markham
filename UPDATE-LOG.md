@@ -7,6 +7,38 @@ A record of every automated update run, newest first. Written by the updater fol
 
 <!-- Newest entries go directly below this line. -->
 
+## 2026-12-22
+
+**Market figures:** No change. TRREB's community reports page still lists Q3 2026 as the newest Markham report. The Q4 2026 address returned a 404.
+**News:** Skipped. Only 1 item dated December 10 to December 22, 2026 qualified, below the minimum of 2: Metrolinx, December 16, naming the two Yonge North tunnel boring machines.
+**Fact check:** angus-glen, berczy-village, box-grove. Two corrections. (1) GO commute minutes on all three pages, because a new Stouffville timetable took effect December 19, 2026: Mount Joy 57 to 58, Markham 52 to 53, Unionville 41 to 43. The timetable effective January 2, 2027 shows the same minutes. (2) box-grove said in four places that Highway 407 is south of the neighbourhood. YRT's Route 9 and Route 14 maps show it to the north, so the direction was corrected. Confirmed: Angus Glen Community Centre and Library and its library branch, Angus Glen Golf Club, Pierre Elliott Trudeau High School (YRDSB, 90 Bur Oak Avenue), YRT routes at all three neighbourhoods, the Box Grove hamlet at 14th Avenue and 9th Line and every TRREB Q2 2026 price and sales figure in the quick stats and price bands.
+**Monthly city figures:** No change. November 2026 is still the newest Market Watch on trreb.ca. The December 2026 address returned a 404.
+**Downsizing guide:** No change. Both tables stay on Q3 2026. Q4 needs the December Market Watch.
+
+Sources:
+- TRREB Market Watch page: https://trreb.ca/index.php/market-news/market-watch
+- TRREB community reports page: https://trreb.ca/market-data/community-reports/
+- TRREB Community Housing Market Report, Markham, Q2 2026: https://trreb.ca/wp-content/files/market-stats/community-reports/2026/Q2/MarkhamQ22026.pdf
+- GO Transit PDF schedules: https://www.gotransit.com/en/see-schedules/pdf-schedules
+- GO Transit Table 71, effective December 19, 2026: https://assets.metrolinx.com/image/upload/v1796136042/Documents/GO/full-schedules/FS19122026/Table71.pdf
+- GO Transit Table 71, effective January 2, 2027: https://assets.metrolinx.com/image/upload/v1797871737/Documents/GO/full-schedules/FS02012027/TABLE71.pdf
+- York Region Transit route maps: https://www.yrt.ca/media/izcnh0re/route-008-map.pdf, https://www.yrt.ca/media/kjhlkamk/route-009-map.pdf, https://www.yrt.ca/media/hdbmymzq/route-014-map.pdf, https://www.yrt.ca/media/j3ddmj1b/route-018-map.pdf
+- City of Markham, Angus Glen Community Centre and Library: https://www.markham.ca/sports-recreation-fitness/community-centres-libraries/angus-glen-community-centre-library
+- Markham Public Library, Angus Glen Branch: https://markhampubliclibrary.ca/locations/ag/
+- Angus Glen Golf Club: https://www.angusglen.com
+- YRDSB, Pierre Elliott Trudeau High School: https://www2.yrdsb.ca/school-profiles/pierre-elliott-trudeau-hs
+- City of Markham, Boxgrove Community Centre: https://www.markham.ca/sports-recreation-fitness/community-centres-libraries/boxgrove-community-centre
+- Metrolinx, December 16, 2026 (opened, not used): https://www.metrolinx.com/en/projects-and-programs/yonge-north-subway-extension/meet-the-newly-named-yonge-north-subway-extension-tunnelling-duo
+
+Needs owner attention:
+- The same Highway 407 error is in two places this routine may not edit: `src/lib/neighbourhood-hubs.ts` line 83 ("with Highway 407 immediately south") and `src/content/blog/markham-homes-near-rouge-national-urban-park.mdx` lines 86 and 96. Highway 407 is north of Box Grove.
+- The other nine neighbourhood pages still quote the September timetable (57, 52, 41 and 35 minutes), as do the blog posts markham-go-train-commute and unionville-vs-markham-village. The December timetable gives 58 from Mount Joy, 53 from Markham, 43 from Unionville and 37 from Milliken. The routine checks three neighbourhoods per run, so the pages will catch up over the next three runs unless you want them done at once. The blog posts need the blog routine or you.
+- Earlier question answered: the older Table 71 file linked on the pages was the one effective September 2026, despite its file name.
+- Not verified and left as is: the Boxgrove retail area, YCDSB elementary schools, the Trudeau catchment and any boundary review of it, highway noise and drive time statements and Box Grove being "close to the Pickering boundary".
+- Opened and rejected for news: York Region newsroom items for December 14 to 21 (appointments, holiday rides, Mulock Drive, a Georgina housing project), the YRT December 20 service changes (no Markham route identified), RECO staffing and governance items, YRDSB and YCDSB school news. The York Region 16th Avenue project page and the YRDSB new schools page show no publication date. The newest City of Markham release listed is dated December 1. No 2027 budget release was found. news.ontario.ca, yorkregion.com, thestar.com and the Globe and Mail would not open.
+- Still open from earlier runs: neighbourhood pages quote Q2 2026 prices while the ticker shows Q3 2026, and the Markham Fairgrounds wording on the Markham Village page.
+- Commits use the KCDryan noreply address. The task prompt takes the email from the last commit, which today was the listing counts bot.
+
 ## 2026-12-09
 
 **Market figures:** Updated to TRREB Q3 2026 (July to September). 10 of 12 neighbourhoods reported. Milliken Mills (reported as East and West) and Downtown Markham (not a TRREB community) stay null. New report at /market-reports/november-2026/, which carries the November Market Watch tables and the Q3 neighbourhood table, the same shape as the September report. No October report was created.
