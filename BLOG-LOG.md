@@ -496,3 +496,13 @@ Other queued drafts checked against live posts: living-in-unionville-markham-a-n
 - Photo for the reserve: "On the edge of town (7178411498).jpg", Loozrboy, CC BY-SA 2.0, Wikimedia Commons, credited, 219 KB
 - Reserve schedule (separate dates, no clash): supplementary-tax-bill-new-home-markham Monday December 14, 2026; selling-a-house-in-markham-in-winter Wednesday December 16, 2026; pre-delivery-inspection-new-home-markham Friday December 18, 2026
 - Needs owner attention: scripts/publish-due.mjs and .github/workflows/publish-due.yml remain uncommitted, so there is no automatic 9 a.m. publish
+
+## 2026-12-23, held draft selling-a-house-in-markham-in-winter fixed (no publish)
+
+- Held by the Markham site agent today. Nothing was published and every draft below stays draft: true
+- Photo: the draft reused the photo live on /blog/overnight-parking-in-markham/ (same file, same imageAlt). Replaced with "Streets are already plowed (16314155770).jpg", Ben Babcock, CC BY 2.0, Wikimedia Commons (licence checked on the file page, FlickreviewR passed), cropped to 1920x1280 to leave out a house number and a licence plate. Checked by credit source and perceptual hash against the Markham, Toronto and North York sites: no reuse. New imageAlt and photo-credits.json entry. The overnight parking post and its photo and credit are unchanged
+- Closing: removed the eXp Realty Brokerage mention and the contact call to action. The post now ends with a pre-showing walk-through step and one mention of the home valuation page
+- FAQ: dropped the filler "Is winter a good time to sell a house in Markham?" (5 to 4 items, schema allows 3 to 8)
+- pre-delivery-inspection-new-home-markham: removed the eXp Realty Brokerage closing paragraph and contact call to action and cut the list of links to one (closing day in Ontario). Photo checked across all three sites, not reused, unchanged
+- public-transit-in-markham: removed the eXp Realty Brokerage closing paragraph and contact call to action. Now ends with a checklist step and one link (GO train commute). Photo checked across all three sites, not reused, unchanged
+- Quick drafts cornell-markham-real-estate-what-makes-it-different and living-in-unionville-markham-a-neighbourhood-guide: checked, no post photo of their own (quick posts use the neighbourhood photo) and no eXp Realty or Team Forward mention, so not changed. Both still end with a contact invitation, worth a look before they go live
