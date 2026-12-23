@@ -519,3 +519,7 @@ Other queued drafts checked against live posts: living-in-unionville-markham-a-n
   - ontario-non-resident-speculation-tax: ends with the relocating guide and the neighbourhood guides (the second link is needed for check:blog's guide or service link rule)
 - None of the five posts names eXp Realty or Team Forward any more
 - Photo: ontario-health-card-after-moving-to-markham shared a byte-identical photo and imageAlt with ontario-non-resident-speculation-tax. The health card post now uses "ServiceOntario5694Hwy7East2.JPG", Raysonho, CC0 1.0, Wikimedia Commons (licence checked on the file page), a ServiceOntario storefront in Markham. Cropped to 1600x1067, with a person in the shaded doorway blurred. Checked by credit source and perceptual hash against the Markham, Toronto and North York sites: no reuse. New imageAlt and photo-credits.json entry. The non-resident speculation tax post keeps its aerial photo, imageAlt and credit unchanged
+
+## 2026-12-23 — Needs owner attention: selling-a-house-in-markham-in-winter held
+- After 2642c93, the dated City snow, windrow and parking figures were re-checked and still match. The photo is now unique, the eXp closing is gone, and the checklist lead-in is neutral.
+- npm run verify failed: the body needs a link to at least one neighbourhood guide, service, buyers or sellers page. The existing /home-valuation/ link does not satisfy check:blog. Publish edit reverted; the post stays a draft.
