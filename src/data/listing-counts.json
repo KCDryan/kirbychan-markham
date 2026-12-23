@@ -1,80 +1,80 @@
 {
-  "updated": "2026-12-22T17:58:59.076Z",
+  "updated": "2026-12-23T17:54:49.455Z",
   "markham": {
-    "total": 773,
+    "total": 760,
     "bungalow": 45,
-    "condo": 232,
-    "townhouse": 153,
-    "house": 346
+    "condo": 227,
+    "townhouse": 150,
+    "house": 341
   },
   "areas": {
     "berczy-village": {
-      "total": 23,
+      "total": 22,
       "bungalow": 2,
       "condo": 1,
       "townhouse": 6,
-      "house": 16
+      "house": 15
     },
     "unionville": {
-      "total": 187,
+      "total": 186,
       "bungalow": 5,
-      "condo": 100,
-      "townhouse": 20,
+      "condo": 98,
+      "townhouse": 21,
       "house": 53
     },
     "cornell": {
-      "total": 44,
+      "total": 43,
       "bungalow": 0,
       "condo": 4,
-      "townhouse": 25,
+      "townhouse": 24,
       "house": 15
     },
     "thornhill": {
-      "total": 130,
-      "bungalow": 16,
-      "condo": 45,
-      "townhouse": 19,
-      "house": 65
+      "total": 126,
+      "bungalow": 15,
+      "condo": 44,
+      "townhouse": 17,
+      "house": 64
     },
     "milliken-mills": {
-      "total": 28,
+      "total": 27,
       "bungalow": 1,
       "condo": 2,
       "townhouse": 2,
-      "house": 15
+      "house": 14
     },
     "box-grove": {
-      "total": 15,
+      "total": 14,
       "bungalow": 1,
       "condo": 0,
       "townhouse": 3,
-      "house": 11
+      "house": 10
     },
     "markham-village": {
-      "total": 30,
+      "total": 29,
       "bungalow": 4,
       "condo": 1,
       "townhouse": 6,
-      "house": 19
+      "house": 18
     },
     "wismer": {
-      "total": 36,
+      "total": 34,
       "bungalow": 0,
-      "condo": 6,
+      "condo": 5,
       "townhouse": 9,
-      "house": 21
+      "house": 20
     },
     "greensborough": {
-      "total": 42,
+      "total": 41,
       "bungalow": 8,
-      "condo": 14,
+      "condo": 13,
       "townhouse": 13,
       "house": 13
     },
     "cathedraltown": {
-      "total": 18,
+      "total": 17,
       "bungalow": 0,
-      "condo": 10,
+      "condo": 9,
       "townhouse": 5,
       "house": 3
     },
