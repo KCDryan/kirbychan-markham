@@ -523,3 +523,8 @@ Other queued drafts checked against live posts: living-in-unionville-markham-a-n
 ## 2026-12-23 — Needs owner attention: selling-a-house-in-markham-in-winter held
 - After 2642c93, the dated City snow, windrow and parking figures were re-checked and still match. The photo is now unique, the eXp closing is gone, and the checklist lead-in is neutral.
 - npm run verify failed: the body needs a link to at least one neighbourhood guide, service, buyers or sellers page. The existing /home-valuation/ link does not satisfy check:blog. Publish edit reverted; the post stays a draft.
+
+## 2026-12-23: Winter draft sellers link, capital gains closing, eXp scan
+- selling-a-house-in-markham-in-winter: added one link to the [page for Markham sellers](/sellers/) in the closing paragraph so check:blog has a sellers page link when the post is published. No other changes; photo, title, FAQs and facts untouched. The post stays draft: true.
+- capital-gains-inherited-property-ontario: closing paragraph rewritten to one sentence with the home valuation and sellers links. Removed the eXp Realty Brokerage mention and the contact call to action, the same pattern as 2642c93. Facts, sources, dates and photo unchanged. The post stays live (draft: false).
+- Scan for eXp Realty and Team Forward across src/content/blog, src/content/blog/quick and drafts/: the only other mention was in a FAQ answer in drafts/What-Downsizing-Clients-Have-Taught-Our-Team.mdx (the TinaCMS file kept out of the site). Removed that one sentence; its draft flag is unchanged. Non-blog pages such as src/pages/cecilia-guo.astro were left alone.
