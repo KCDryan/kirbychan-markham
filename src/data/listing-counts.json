@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-23T17:54:49.455Z",
+  "updated": "2026-12-24T17:46:28.234Z",
   "markham": {
-    "total": 760,
+    "total": 751,
     "bungalow": 45,
-    "condo": 227,
+    "condo": 225,
     "townhouse": 150,
-    "house": 341
+    "house": 335
   },
   "areas": {
     "berczy-village": {
-      "total": 22,
+      "total": 20,
       "bungalow": 2,
       "condo": 1,
       "townhouse": 6,
-      "house": 15
+      "house": 13
     },
     "unionville": {
-      "total": 186,
+      "total": 184,
       "bungalow": 5,
-      "condo": 98,
+      "condo": 97,
       "townhouse": 21,
       "house": 53
     },
@@ -30,32 +30,32 @@
       "house": 15
     },
     "thornhill": {
-      "total": 126,
+      "total": 125,
       "bungalow": 15,
-      "condo": 44,
+      "condo": 43,
       "townhouse": 17,
       "house": 64
     },
     "milliken-mills": {
-      "total": 27,
+      "total": 26,
       "bungalow": 1,
       "condo": 2,
       "townhouse": 2,
-      "house": 14
+      "house": 13
     },
     "box-grove": {
-      "total": 14,
+      "total": 13,
       "bungalow": 1,
       "condo": 0,
       "townhouse": 3,
-      "house": 10
+      "house": 9
     },
     "markham-village": {
-      "total": 29,
+      "total": 28,
       "bungalow": 4,
       "condo": 1,
       "townhouse": 6,
-      "house": 18
+      "house": 17
     },
     "wismer": {
       "total": 34,
