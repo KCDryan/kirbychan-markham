@@ -1,6 +1,6 @@
 ---
 // Anna Xayavong's own page. The facts come from REALTOR.ca and the profile on markhamrealtor.com.
-// The phone is the team's line until Anna gives a direct number (src/data/site.json, `team`).
+// The phone is Anna's direct number, given by the owner 2026-12-24 (src/data/site.json, `team`).
 import { getImage } from 'astro:assets';
 import Page from '../layouts/Page.astro';
 import Photo from '../components/Photo.astro';
@@ -22,7 +22,7 @@ const image = src ? new URL((await getImage({ src, width: 800, format: 'jpg' }))
 const faq = [
   {
     q: 'How do I contact Anna Xayavong?',
-    a: `Call the team on ${m.phone} and ask for Anna. You can also send an enquiry through the contact page or email the team at ${site.contact.email}.`,
+    a: `Call Anna on ${m.phone}. You can also send an enquiry through the contact page or email the team at ${site.contact.email}.`,
   },
   {
     q: 'What does Anna help with?',
@@ -45,7 +45,7 @@ const faq = [
 
 <Page
   title="Anna Xayavong | Broker, Markham Real Estate"
-  description="Meet Anna Xayavong, Broker with Team Forward at eXp Realty Brokerage. Call (647) 249-7105 to talk about buying, selling or renting a home in the GTA."
+  description="Meet Anna Xayavong, Broker with Team Forward at eXp Realty Brokerage. Call (416) 738-5595 to talk about buying, selling or renting a home in the GTA."
   eyebrow="Meet Anna"
   h1="Anna Xayavong"
   lede={`${m.title} with ${m.team} at ${site.brokerage.legalName}.`}
@@ -69,7 +69,7 @@ const faq = [
           Before joining eXp, Anna was a broker with Keller Williams Referred Urban Realty in Toronto.
         </p>
         <p>
-          Call the team on <a href={m.phoneHref}>{m.phone}</a> and ask for Anna. You can also send an enquiry from the
+          Call Anna on <a href={m.phoneHref}>{m.phone}</a> to talk about a move. You can also send an enquiry from the
           <a href="/contact/">contact page</a> and say which situation you are in.
         </p>
         <p class="ax-actions">
