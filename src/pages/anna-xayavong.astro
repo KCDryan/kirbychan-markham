@@ -1,0 +1,172 @@
+---
+// Anna Xayavong's own page. The facts come from REALTOR.ca and the profile on markhamrealtor.com.
+// The phone is the team's line until Anna gives a direct number (src/data/site.json, `team`).
+import { getImage } from 'astro:assets';
+import Page from '../layouts/Page.astro';
+import Photo from '../components/Photo.astro';
+import ServiceGrid from '../components/ServiceGrid.astro';
+import Cta from '../components/Cta.astro';
+import site from '../data/site.json';
+import { photo } from '../lib/photos';
+import { teamMember } from '../lib/schema';
+
+const m = site.team.find((t) => t.id === 'anna-xayavong')!;
+const crumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Meet Kirby', path: '/about/' },
+  { name: m.name, path: m.path },
+];
+const src = photo(m.photo);
+const image = src ? new URL((await getImage({ src, width: 800, format: 'jpg' })).src, site.url).href : undefined;
+
+const faq = [
+  {
+    q: 'How do I contact Anna Xayavong?',
+    a: `Call the team on ${m.phone} and ask for Anna. You can also send an enquiry through the contact page or email the team at ${site.contact.email}.`,
+  },
+  {
+    q: 'What does Anna help with?',
+    a: 'Anna works on houses, condos and rentals across the Greater Toronto Area, from downtown Toronto condos to detached luxury homes.',
+  },
+  {
+    q: 'What is Anna Xayavong registered as?',
+    a: `Anna Xayavong is a ${m.title} with ${m.team} at ${site.brokerage.legalName}. You can check any Ontario registrant on the public register of the Real Estate Council of Ontario at reco.on.ca.`,
+  },
+  {
+    q: 'Who runs this website?',
+    a: `This website is run by Kirby Chan & Co. Real Estate Team at ${site.brokerage.legalName}. Kirby Chan, Broker and co-founder Carrie Szeto lead that team.`,
+  },
+  {
+    q: 'Which areas does this website cover?',
+    a: 'It focuses on Markham, with a guide to each of its main neighbourhoods and the homes for sale, sold prices and calculators that go with them.',
+  },
+];
+---
+
+<Page
+  title="Anna Xayavong | Broker, Markham Real Estate"
+  description="Meet Anna Xayavong, Broker with Team Forward at eXp Realty Brokerage. Call (647) 249-7105 to talk about buying, selling or renting a home in the GTA."
+  eyebrow="Meet Anna"
+  h1="Anna Xayavong"
+  lede={`${m.title} with ${m.team} at ${site.brokerage.legalName}.`}
+  crumbs={crumbs}
+  faq={faq}
+  extraJsonLd={[teamMember(m, image)]}
+>
+  <section class="section">
+    <div class="wrap ax-grid">
+      <div class="ax-media">
+        <Photo name={m.photo} alt="Anna Xayavong, wearing a black top" label="Portrait of Anna Xayavong" ratio="1 / 1" sizes="320px" priority />
+        <p class="ax-caption"><strong>{m.name}</strong>, {m.title}</p>
+        <p class="ax-caption">{m.team} | {site.brokerage.legalName}</p>
+      </div>
+      <div class="ax-copy">
+        <p class="lede">
+          Anna Xayavong is a {m.title} with {m.team} at {site.brokerage.legalName}. Anna works on houses, condos and
+          rentals across the Greater Toronto Area, from downtown Toronto condos to detached luxury homes.
+        </p>
+        <p>
+          Before joining eXp, Anna was a broker with Keller Williams Referred Urban Realty in Toronto.
+        </p>
+        <p>
+          Call the team on <a href={m.phoneHref}>{m.phone}</a> and ask for Anna. You can also send an enquiry from the
+          <a href="/contact/">contact page</a> and say which situation you are in.
+        </p>
+        <p class="ax-actions">
+          <a class="btn btn--primary" href={m.phoneHref}>Call {m.phone}</a>
+          <a class="btn btn--ghost" href="/contact/">Send an enquiry</a>
+        </p>
+        <p class="ax-note">
+          {m.team} | {site.brokerage.legalName}. This website is run by Kirby Chan &amp; Co. Real Estate Team. Learn about the
+          people who lead it on the <a href="/about/">Meet Kirby page</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="wrap-narrow prose">
+      <h2>Where to start in Markham</h2>
+      <p>
+        Before you call, these pages show the numbers and the neighbourhood facts most moves start from. Browse
+        <a href="/homes-for-sale/">every Markham home for sale</a>, see
+        <a href="/sold/">what nearby homes sold for</a> and check
+        <a href="/markham-house-prices/">Markham house prices by property type</a>. Each of the twelve
+        <a href="/neighbourhoods/">Markham neighbourhoods</a> has its own guide.
+      </p>
+      <p>
+        To work out the cost of a move, use the
+        <a href="/land-transfer-tax-calculator-markham/">land transfer tax calculator</a> and the
+        <a href="/mortgage-calculator-markham/">mortgage calculator</a>. If you own a home and want to know what it could
+        sell for, ask for a <a href="/home-valuation/">home valuation</a>.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Ways we can help</p>
+        <h2>Situations Kirby Chan &amp; Co. helps with in Markham</h2>
+      </div>
+      <ServiceGrid level={3} />
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="wrap-narrow prose">
+      <h2>Questions about Anna</h2>
+      {
+        faq.map((f) => (
+          <>
+            <h3>{f.q}</h3>
+            <p>{f.a}</p>
+          </>
+        ))
+      }
+    </div>
+  </section>
+
+  <Cta />
+</Page>
+
+<style>
+  .ax-grid {
+    display: grid;
+    gap: var(--sp-7);
+    align-items: start;
+  }
+  .ax-media {
+    max-width: 320px;
+  }
+  .ax-caption {
+    margin-top: var(--sp-3);
+    font-size: 0.85rem;
+    color: var(--text-muted);
+  }
+  .ax-caption + .ax-caption {
+    margin-top: 0.1rem;
+  }
+  .ax-caption strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+  .ax-copy > p + p {
+    margin-top: var(--sp-5);
+  }
+  .ax-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--sp-3);
+  }
+  .ax-note {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+  }
+  @media (min-width: 900px) {
+    .ax-grid {
+      grid-template-columns: 320px 1fr;
+      gap: var(--sp-8, 4rem);
+    }
+  }
+</style>

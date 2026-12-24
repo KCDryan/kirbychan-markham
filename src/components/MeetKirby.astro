@@ -12,7 +12,7 @@ const team = lang === 'en' ? site.team : [];
 
 <section class="kirby section section--alt">
   <div class="wrap kirby__inner">
-    <div class:list={['kirby__media', team.length > 0 && 'kirby__media--pair']}>
+    <div class:list={['kirby__media', team.length > 0 && 'kirby__media--pair', team.length > 1 && 'kirby__media--trio']}>
       <figure class="kirby__person">
         <Photo name="kirby-portrait" alt={dict.about.photoAlt} label="Portrait of Kirby Chan" ratio="1 / 1" sizes="(min-width: 880px) 220px, 45vw" />
         <figcaption class="broker-caption"><strong>Kirby Chan</strong>, Broker</figcaption>
@@ -39,7 +39,10 @@ const team = lang === 'en' ? site.team : [];
       {
         team.map((m) => (
           <p class="kirby__also">
-            <strong>{m.name}</strong> is our main Markham agent. She speaks {m.languages.join(' and ')}. Call{' '}
+            <strong>{m.name}</strong>
+            {m.id === 'cecilia-guo'
+              ? ` is our main Markham agent. She speaks ${m.languages.join(' and ')}. Call `
+              : ` is a ${m.title} with ${m.team}, helping with houses, condos and rentals across the GTA. Call `}
             <a href={m.phoneHref}>{m.phone}</a> or <a href={m.path}>meet {m.name.split(' ')[0]}</a>.
           </p>
         ))
@@ -64,6 +67,10 @@ const team = lang === 'en' ? site.team : [];
     grid-template-columns: 1fr 1fr;
     gap: var(--sp-4);
     max-width: 480px;
+  }
+  .kirby__media--trio {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--sp-3);
   }
   .kirby__person {
     margin: 0;

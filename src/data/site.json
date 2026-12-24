@@ -38,6 +38,24 @@
       "phoneIntl": "+1-647-860-2266",
       "path": "/cecilia-guo/",
       "photo": "cecilia-guo"
+    },
+    {
+      "id": "anna-xayavong",
+      "name": "Anna Xayavong",
+      "title": "Broker",
+      "team": "Team Forward",
+      "role": "Houses, condos and rentals",
+      "languages": [
+        "English"
+      ],
+      "languageCodes": [
+        "en"
+      ],
+      "phone": "(647) 249-7105",
+      "phoneHref": "tel:+16472497105",
+      "phoneIntl": "+1-647-249-7105",
+      "path": "/anna-xayavong/",
+      "photo": "anna-xayavong"
     }
   ],
   "brokerage": {
