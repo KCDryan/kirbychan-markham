@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-26T16:52:03.689Z",
+  "updated": "2026-12-27T17:23:34.397Z",
   "markham": {
-    "total": 745,
+    "total": 744,
     "bungalow": 45,
     "condo": 226,
     "townhouse": 147,
-    "house": 331
+    "house": 330
   },
   "areas": {
     "berczy-village": {
-      "total": 19,
+      "total": 20,
       "bungalow": 2,
       "condo": 1,
       "townhouse": 6,
-      "house": 12
+      "house": 13
     },
     "unionville": {
       "total": 185,
@@ -37,11 +37,11 @@
       "house": 63
     },
     "milliken-mills": {
-      "total": 25,
+      "total": 24,
       "bungalow": 1,
       "condo": 2,
       "townhouse": 2,
-      "house": 12
+      "house": 11
     },
     "box-grove": {
       "total": 13,
