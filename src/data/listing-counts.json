@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-27T17:23:34.397Z",
+  "updated": "2026-12-28T21:31:23.310Z",
   "markham": {
-    "total": 744,
+    "total": 740,
     "bungalow": 45,
     "condo": 226,
-    "townhouse": 147,
-    "house": 330
+    "townhouse": 146,
+    "house": 327
   },
   "areas": {
     "berczy-village": {
@@ -58,11 +58,11 @@
       "house": 17
     },
     "wismer": {
-      "total": 34,
+      "total": 33,
       "bungalow": 0,
       "condo": 5,
       "townhouse": 9,
-      "house": 20
+      "house": 19
     },
     "greensborough": {
       "total": 41,
