@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-28T21:31:23.310Z",
+  "updated": "2026-12-29T18:52:04.917Z",
   "markham": {
-    "total": 740,
-    "bungalow": 45,
-    "condo": 226,
-    "townhouse": 146,
-    "house": 327
+    "total": 731,
+    "bungalow": 43,
+    "condo": 222,
+    "townhouse": 144,
+    "house": 324
   },
   "areas": {
     "berczy-village": {
@@ -16,25 +16,25 @@
       "house": 13
     },
     "unionville": {
-      "total": 185,
+      "total": 182,
       "bungalow": 5,
-      "condo": 99,
-      "townhouse": 21,
-      "house": 52
+      "condo": 96,
+      "townhouse": 20,
+      "house": 53
     },
     "cornell": {
-      "total": 43,
+      "total": 42,
       "bungalow": 0,
       "condo": 4,
       "townhouse": 24,
-      "house": 15
+      "house": 14
     },
     "thornhill": {
-      "total": 124,
-      "bungalow": 15,
-      "condo": 43,
+      "total": 120,
+      "bungalow": 13,
+      "condo": 42,
       "townhouse": 17,
-      "house": 63
+      "house": 60
     },
     "milliken-mills": {
       "total": 24,
@@ -58,10 +58,10 @@
       "house": 17
     },
     "wismer": {
-      "total": 33,
+      "total": 32,
       "bungalow": 0,
       "condo": 5,
-      "townhouse": 9,
+      "townhouse": 8,
       "house": 19
     },
     "greensborough": {
