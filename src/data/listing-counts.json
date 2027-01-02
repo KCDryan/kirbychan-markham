@@ -1,11 +1,11 @@
 {
-  "updated": "2027-01-01T18:53:10.297Z",
+  "updated": "2027-01-02T17:25:55.240Z",
   "markham": {
-    "total": 636,
+    "total": 634,
     "bungalow": 39,
-    "condo": 191,
-    "townhouse": 128,
-    "house": 282
+    "condo": 192,
+    "townhouse": 129,
+    "house": 278
   },
   "areas": {
     "berczy-village": {
@@ -16,10 +16,10 @@
       "house": 11
     },
     "unionville": {
-      "total": 157,
+      "total": 158,
       "bungalow": 4,
       "condo": 84,
-      "townhouse": 15,
+      "townhouse": 16,
       "house": 46
     },
     "thornhill": {
@@ -44,11 +44,11 @@
       "house": 8
     },
     "cornell": {
-      "total": 36,
+      "total": 35,
       "bungalow": 0,
       "condo": 3,
       "townhouse": 22,
-      "house": 11
+      "house": 10
     },
     "markham-village": {
       "total": 27,
